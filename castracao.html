@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa ARCA - Agendamento de Castração</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/style.css" rel="stylesheet">
+</head>
+<body class="public-body">
+
+<!-- HEADER -->
+<header class="public-header d-flex justify-content-between align-items-center">
+  <a href="index.html" class="logo-link">
+    <img src="assets/logo.png" alt="Programa ARCA">
+  </a>
+  <nav class="d-none d-md-flex">
+    <a class="nav-link" href="index.html">Início</a>
+    <a class="nav-link" href="#sobre">Sobre Nós</a>
+    <a class="nav-link active" href="#servicos">Serviços</a>
+    <a class="nav-link" href="#footer">Contato</a>
+    <a class="nav-link" href="notificacoes.html">Notificações</a>
+  </nav>
+  <a href="login.html">
+    <img src="https://i.pravatar.cc/100?img=47" alt="Usuário" class="avatar">
+  </a>
+</header>
+
+<nav class="d-flex d-md-none justify-content-around bg-white border-bottom py-2 flex-wrap">
+  <a class="nav-link" href="index.html">Início</a>
+    <a class="nav-link" href="#sobre">Sobre Nós</a>
+    <a class="nav-link active" href="#servicos">Serviços</a>
+    <a class="nav-link" href="#footer">Contato</a>
+    <a class="nav-link" href="notificacoes.html">Notificações</a>
+</nav>
+
+<section class="service-hero">
+  <div class="icon-circle"><i class="bi bi-calendar2-check-fill text-white"></i></div>
+  <h1>Agendamento de Castração</h1>
+  <p>Ajude-nos a localizar animais em situação de vulnerabilidade.</p>
+</section>
+
+<section class="form-content">
+  <div class="container">
+    <h4 class="mb-4">Preencha com os dados do seu pet:</h4>
+
+    <form action="resumo-castracao.html">
+      <label>Nome do animal *</label>
+      <input type="text" class="form-control" placeholder="Rabito">
+
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <label>Espécie *</label>
+          <select class="form-select">
+            <option selected disabled>Selecione</option>
+            <option>Cachorro</option>
+            <option>Gato</option>
+          </select>
+        </div>
+        <div class="col-12 col-md-6">
+          <label>Raça *</label>
+          <input type="text" class="form-control" placeholder="Vira-lata">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <label>Idade *</label>
+          <input type="text" class="form-control" placeholder="3">
+        </div>
+        <div class="col-12 col-md-6">
+          <label>Peso (em quilogramas) *</label>
+          <input type="text" class="form-control" placeholder="25">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-12 col-md-6">
+          <label>Sexo *</label>
+          <select class="form-select">
+            <option selected>Macho</option>
+            <option>Fêmea</option>
+          </select>
+        </div>
+        <div class="col-12 col-md-6">
+          <label>Porte *</label>
+          <select class="form-select">
+            <option selected disabled>Selecione</option>
+            <option>Pequeno</option>
+            <option>Médio</option>
+            <option>Grande</option>
+          </select>
+        </div>
+      </div>
+
+      <label>Unidade / Local de atendimento *</label>
+      <select class="form-select mb-4">
+        <option selected disabled>Selecione</option>
+        <option>Serra</option>
+        <option>Carapina</option>
+        <option>Laranjeiras</option>
+      </select>
+
+      <h4 class="mb-3">Agora selecione a melhor data e horário para realizar o procedimento:</h4>
+
+      <div class="calendar-box mb-4">
+        <div class="row g-4">
+          <div class="col-12 col-lg-7">
+            <div class="calendar-inner">
+              <table>
+                <thead>
+                  <tr>
+                    <th>dom.</th><th>seg.</th><th>ter.</th><th>qua.</th><th>qui.</th><th>sex.</th><th>sáb</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td></td><td></td><td></td><td></td><td></td><td class="has-day">1</td><td>2</td></tr>
+                  <tr><td>3</td><td class="has-day">4</td><td class="has-day">5</td><td class="has-day">6</td><td class="has-day">7</td><td class="has-day">8</td><td>9</td></tr>
+                  <tr><td>10</td><td class="has-day">11</td><td class="has-day">12</td><td class="has-day">13</td><td class="has-day">14</td><td class="has-day">15</td><td>16</td></tr>
+                  <tr><td>17</td><td class="has-day">18</td><td class="has-day">19</td><td class="has-day selected">20</td><td class="has-day">21</td><td class="has-day">22</td><td>23</td></tr>
+                  <tr><td>24</td><td class="has-day">25</td><td class="has-day">26</td><td class="has-day">27</td><td class="has-day">28</td><td class="has-day">29</td><td>30</td></tr>
+                  <tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                </tbody>
+              </table>
+              <div class="text-center fw-bold" style="color: var(--teal-dark);">MAIO 2026</div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5 schedule-info">
+            <h6 class="mb-3">Data Selecionada: 20/05/2026</h6>
+            <h6 class="mb-2">Horários Disponíveis:</h6>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="horario" id="h08">
+              <label class="form-check-label" for="h08">08:00</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="horario" id="h09" checked>
+              <label class="form-check-label" for="h09">09:00</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="horario" id="h11">
+              <label class="form-check-label" for="h11">11:00</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="horario" id="h14">
+              <label class="form-check-label" for="h14">14:00</label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="mb-3">Lembre-se, para a saúde do seu pet é muito importante se cumpra os seguintes requisitos pré-cirúrgico:</h4>
+      <ul class="requisitos-list mb-4">
+        <li><i class="bi bi-arrow-right"></i>Animal com mais de 6 meses de idade;</li>
+        <li><i class="bi bi-arrow-right"></i>Fêmea fora do cio;</li>
+        <li><i class="bi bi-arrow-right"></i>Jejum de 12 horas;</li>
+        <li><i class="bi bi-arrow-right"></i>Vacinas em dia;</li>
+        <li><i class="bi bi-arrow-right"></i>Peso adequado.</li>
+      </ul>
+
+      <div class="text-center">
+        <button type="submit" class="btn btn-submit">AGENDAR CASTRAÇÃO</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer-section">
+  <div class="row">
+    <div class="col-12 col-md-4 mb-4">
+      <img src="assets/logo.png" alt="Programa ARCA" class="footer-logo"><br>
+      <small>Animais Resgatados, Cuidados e Acolhidos. Criado pelo Decreto Municipal nº 2.74/2022.</small>
+    </div>
+    <div class="col-12 col-md-4 mb-4">
+      <h6>CONTATOS</h6>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>Programa ARCA</strong><br><span class="ms-4">(27) 98166-0447 - (27) 32912399</span></div>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>Fiscalização Ambiental</strong><br><span class="ms-4">(27) 99951-2321</span></div>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>CCZ - Zoonoses</strong><br><span class="ms-4">(27) 3228-4709</span></div>
+    </div>
+    <div class="col-12 col-md-4 mb-4">
+      <h6>LOCALIZAÇÃO</h6>
+      <p>localização blblblblblslblsdlblbsl</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    c 2026 Programa ARCA - Prefeitura Municipal da Serra. Todos os direitos reservados.
+    <i class="bi bi-question-circle help-icon"></i>
+  </div>
+</footer>
+
+</body>
+</html>

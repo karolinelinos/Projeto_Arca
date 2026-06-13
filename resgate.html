@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa ARCA - Solicitar Resgate</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/style.css" rel="stylesheet">
+</head>
+<body class="public-body">
+
+<header class="public-header d-flex justify-content-between align-items-center">
+  <a href="index.html" class="logo-link">
+    <img src="assets/logo.png" alt="Programa ARCA">
+  </a>
+  <nav class="d-none d-md-flex">
+    <a class="nav-link" href="index.html">Início</a>
+    <a class="nav-link" href="#sobre">Sobre Nós</a>
+    <a class="nav-link active" href="#servicos">Serviços</a>
+    <a class="nav-link" href="#footer">Contato</a>
+    <a class="nav-link" href="notificacoes.html">Notificações</a>
+  </nav>
+  <a href="login.html">
+    <img src="https://i.pravatar.cc/100?img=47" alt="Usuário" class="avatar">
+  </a>
+</header>
+
+<nav class="d-flex d-md-none justify-content-around bg-white border-bottom py-2 flex-wrap">
+  <a class="nav-link" href="index.html">Início</a>
+    <a class="nav-link" href="#sobre">Sobre Nós</a>
+    <a class="nav-link active" href="#servicos">Serviços</a>
+    <a class="nav-link" href="#footer">Contato</a>
+    <a class="nav-link" href="notificacoes.html">Notificações</a>
+</nav>
+
+<section class="service-hero">
+  <div class="icon-circle"><i class="bi bi-paw-fill text-white"></i></div>
+  <h1>Solicitar Resgate</h1>
+  <p>Ajude-nos a localizar animais em situação de vulnerabilidade.</p>
+</section>
+
+<section class="form-content">
+  <div class="container">
+    <h4 class="mb-4">Preencha as informações abaixo:</h4>
+
+    <form action="confirmacao-resgate.html">
+      <div class="row">
+        <div class="col-12 col-md-4 mb-2">
+          <label>Tipo de Animal *</label>
+          <select class="form-select">
+            <option>Cachorro</option>
+            <option>Gato</option>
+            <option>Outro</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-12 col-md-5">
+          <label>Rua *</label>
+          <input type="text" class="form-control" placeholder="Rua Maestro Antônio Cícero">
+        </div>
+        <div class="col-12 col-md-4">
+          <label>Bairro *</label>
+          <input type="text" class="form-control" placeholder="Caçaroca">
+        </div>
+        <div class="col-12 col-md-3">
+          <label>Número *</label>
+          <input type="text" class="form-control" placeholder="111">
+        </div>
+      </div>
+
+      <label>Ponto de referência *</label>
+      <input type="text" class="form-control">
+
+      <label>Descrição do estado do animal *</label>
+      <textarea class="form-control" rows="5"></textarea>
+
+      <label class="mt-2">Upload de foto</label>
+      <div class="upload-box mb-3">
+        <i class="bi bi-cloud-arrow-down-fill"></i>
+        <input type="file" class="d-none">
+      </div>
+
+      <label>Urgência *</label>
+      <div class="urgency-options mb-4">
+        <label><input type="radio" name="urgencia" value="baixa"> Baixa</label>
+        <label><input type="radio" name="urgencia" value="media"> Média</label>
+        <label><input type="radio" name="urgencia" value="alta"> Alta</label>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" class="btn btn-submit">ENVIAR SOLICITAÇÃO</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer class="footer-section">
+  <div class="row">
+    <div class="col-12 col-md-4 mb-4">
+      <img src="assets/logo.png" alt="Programa ARCA" class="footer-logo"><br>
+      <small>Animais Resgatados, Cuidados e Acolhidos. Criado pelo Decreto Municipal nº 2.74/2022.</small>
+    </div>
+    <div class="col-12 col-md-4 mb-4">
+      <h6>CONTATOS</h6>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>Programa ARCA</strong><br><span class="ms-4">(27) 98166-0447 - (27) 32912399</span></div>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>Fiscalização Ambiental</strong><br><span class="ms-4">(27) 99951-2321</span></div>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>CCZ - Zoonoses</strong><br><span class="ms-4">(27) 3228-4709</span></div>
+    </div>
+    <div class="col-12 col-md-4 mb-4">
+      <h6>LOCALIZAÇÃO</h6>
+      <p>localização blblblblblslblsdlblbsl</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    c 2026 Programa ARCA - Prefeitura Municipal da Serra. Todos os direitos reservados.
+    <i class="bi bi-question-circle help-icon"></i>
+  </div>
+</footer>
+
+</body>
+</html>

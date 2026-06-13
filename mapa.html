@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programa ARCA - Mapa de Chamados</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="assets/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="header-bar d-flex justify-content-between align-items-center">
+  <a href="dashboard.html" class="logo-link">
+    <img src="assets/logo.png" alt="Programa ARCA">
+  </a>
+  <nav class="d-none d-md-flex">
+    <a class="nav-link" href="dashboard.html">Dashboard</a>
+    <a class="nav-link" href="buscar-cidadao.html">Buscar Cidadão</a>
+    <a class="nav-link" href="alertas.html">Alertas</a>
+    <a class="nav-link active" href="mapa.html">Mapa</a>
+  </nav>
+  <a href="dashboard.html">
+    <img src="https://i.pravatar.cc/100?img=47" alt="Usuário" class="avatar">
+  </a>
+</header>
+
+<nav class="d-flex d-md-none justify-content-around bg-white border-bottom py-2 flex-wrap">
+  <a class="nav-link" href="dashboard.html">Dashboard</a>
+  <a class="nav-link" href="buscar-cidadao.html">Buscar Cidadão</a>
+  <a class="nav-link" href="alertas.html">Alertas</a>
+  <a class="nav-link active" href="mapa.html">Mapa</a>
+</nav>
+
+<section class="hero-section">
+  <div class="icon-circle"><i class="bi bi-geo-alt-fill text-white"></i></div>
+  <h1>Mapa de chamados</h1>
+  <p>Acompanhe a localização dos chamados de resgate e solicitações.</p>
+</section>
+
+<section class="content-section">
+
+  <div class="row g-4">
+    <div class="col-12 col-lg-7">
+      <div class="map-frame">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-40.3650%2C-20.1550%2C-40.2750%2C-20.0950&amp;layer=mapnik&amp;marker=-20.1241%2C-40.3093"
+          allowfullscreen loading="lazy">
+        </iframe>
+      </div>
+      <small class="text-muted">Mapa: Serra - ES (OpenStreetMap)</small>
+    </div>
+
+    <div class="col-12 col-lg-5">
+      <div class="info-card d-flex justify-content-between align-items-center">
+        <div>
+          <div class="fw-bold mb-1">Bairro A</div>
+          <div><span class="status-dot dot-red"></span>Alto - 12 chamados ativos</div>
+        </div>
+        <a href="#" class="btn btn-ver">VER</a>
+      </div>
+
+      <div class="info-card d-flex justify-content-between align-items-center">
+        <div>
+          <div class="fw-bold mb-1">Bairro B</div>
+          <div><span class="status-dot dot-yellow"></span>Médio - 5 chamados ativos</div>
+        </div>
+        <a href="#" class="btn btn-ver">VER</a>
+      </div>
+
+      <div class="info-card d-flex justify-content-between align-items-center">
+        <div>
+          <div class="fw-bold mb-1">Bairro C</div>
+          <div><span class="status-dot dot-green"></span>Baixo - 1 chamado ativo</div>
+        </div>
+        <a href="#" class="btn btn-ver">VER</a>
+      </div>
+
+      <div class="info-card d-flex justify-content-between align-items-center">
+        <div>
+          <div class="fw-bold mb-1">Bairro D</div>
+          <div><span class="status-dot dot-red"></span>Alto - 9 chamados ativos</div>
+        </div>
+        <a href="#" class="btn btn-ver">VER</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer-section">
+  <div class="row">
+    <div class="col-12 col-md-4 mb-4">
+      <img src="assets/logo.png" alt="Programa ARCA" class="footer-logo"><br>
+      <small>Animais Resgatados, Cuidados e Acolhidos. Criado pelo Decreto Municipal nº 2.74/2022.</small>
+    </div>
+    <div class="col-12 col-md-4 mb-4">
+      <h6>CONTATOS</h6>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>Programa ARCA</strong><br><span class="ms-4">(27) 98166-0447 - (27) 32912399</span></div>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>Fiscalização Ambiental</strong><br><span class="ms-4">(27) 99951-2321</span></div>
+      <div class="footer-contact mb-2"><i class="bi bi-telephone-fill"></i><strong>CCZ - Zoonoses</strong><br><span class="ms-4">(27) 3228-4709</span></div>
+    </div>
+    <div class="col-12 col-md-4 mb-4">
+      <h6>LOCALIZAÇÃO</h6>
+      <p>localização blblblblblslblsdlblbsl</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    c 2026 Programa ARCA - Prefeitura Municipal da Serra. Todos os direitos reservados.
+    <i class="bi bi-question-circle help-icon"></i>
+  </div>
+</footer>
+
+</body>
+</html>
